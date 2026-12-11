@@ -2,8 +2,6 @@
 
 ## About
 
-This repository contains a frontend practice project developed using **HTML5 and CSS3** as part of my web development learning journey.
-
 The project is a static Hot Wheels toy car store webpage created to practise and understand the fundamentals of HTML and CSS, including webpage structuring, styling, layouts, and responsive design.
 
 ## Concepts Covered
@@ -37,7 +35,6 @@ The project is a static Hot Wheels toy car store webpage created to practise and
 
 - HTML5
 - CSS3
-- Visual Studio Code
 
 ## What I Learned
 
@@ -52,8 +49,4 @@ The project is a static Hot Wheels toy car store webpage created to practise and
 
 This is a learning and practice project. The primary objective is to strengthen my understanding of HTML and CSS through practical implementation.
 
-More frontend practice projects and concepts will be added as I continue learning.
-
 ---
-
-**Developed as part of my Web Development Learning Journey.**
